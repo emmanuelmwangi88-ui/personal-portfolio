@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="static/css/style.css">
+        <style>
+    .container {
+      display: flex;          /* Enables flexbox */
+      align-items: center;    /* Vertically aligns items */
+      gap: 20px;              /* Space between image and text */
+    }
+    .profile-pic {
+      width: 150px;           /* Adjust size */
+      height: 150px;
+      border-radius: 50%;     /* Makes it circular */
+    }
+    .paragraph {
+      max-width: 500px;       /* Controls text width */
+    }
+  </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#about"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="#My skills"><i class="fas fa-tasks"></i> Skills</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+                <li><a href="#my projects"><i class="fas fa-briefcase"></i> Projects</a></li>
+ </ul>
+        </nav>
+    </header>
+
+<main>
+    <div id="portfolio-title"><h1>MY PORTFOLIO WEBSITE</h1><border ></div><br><br>
+
+        <margin : 20px>
+         <section id="home">
+            <h1>Welcome to my portfolio website</h1>
+            <p>This is a sample portfolio website created for demonstration purposes. It showcases my skills, projects, and contact information.</p>
+        </section>
+            </margin>
+
+        <section id="about">
+            <h1>About me</h1>
+            <div class="container">
+            <img src="static/images/IMG_20260305_071441.jpg" alt="Profile Picture" class="profile-pic" width="200" height="200">
+            <p class="paragraph">My name is Emmanuel. I am a full-stack developer.Self taught with a passion for creating efficient and scalable web applications.</p>
+        </div>
+        </section>
+
+        <section id="My skills">
+            <h1>My Skills</h1>
+            <p>My skills include; 
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Python</li>
+                </ul>
+            </p>
+        </section>
+
+   <section id="contact">
+            <h1>Contact Me</h1>
+            <p>This section contains my contact information.
+                <form>
+                    <label for="name">Full name :</label>
+                    <input type="text" id="name" name="name" placeholder="Jane Doe" required><br><br>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="jane.doe@example.com"><br><br>
+                    <label for="phone">Phone number:</label>
+                    <input id="phone" name="phone" placeholder="+254 700 000 000"><br><br>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" placeholder="Enter your message here..." ></textarea><br><br>
+                    <button type="submit" value="Submit">
+                        Submit
+                    </button>
+                 
+                    <h2>Preferred contact method:</h2>
+                    <label>
+                        <input type="radio" name="contact_method" value="email" checked> Email
+                    </label>
+                    <label>
+                        <input type="radio" name="contact_method" value="phone"> Phone
+                    </label>
+
+                </form>
+            </p>
+        </section>
+
+        <section id="my projects">
+            <h1>My Projects</h1>
+            <p>This section contains some of my projects.
+                <ul>
+                    <li><a href="project1.html">A wildlife population monitoring app</a></li>
+                    <li><a href="project2.html">A mobile app for fitness tracking</a></li>
+                    <li><a href="project3.html">A web application for task management</a></li>
+                </ul>
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Your Company. All rights reserved.</p>
+        <warning>Disclaimer: This is a sample portfolio website created for demonstration purposes. The content and projects listed are fictional and do not represent real work or achievements.</warning>
+    </footer>
+
+</body>
+</html>

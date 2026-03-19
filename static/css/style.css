@@ -1,0 +1,108 @@
+body {
+    background-image: url('/static/images/tsavo.png');
+    background-repeat: no-repeat ;
+    background-size: cover;
+    max-width: 100%;
+    font-family: Arial, sans-serif;
+    margin: 0px;
+    padding: 1rem;
+}
+header {
+    background-color: #0e310b;
+    color: white;
+    padding: 1rem;
+}
+nav ul {
+    list-style-type: none;
+    padding: 1rem;
+    display: flex;
+    gap: 1rem;
+}
+nav ul li {
+    display: inline;
+}
+nav ul li a {
+    color: rgb(251, 243, 243);
+    text-decoration: none;
+}
+nav ul li a:hover {
+    background-color: aquamarine;
+}
+
+div {
+    border-width: 5px;
+    border-color: #3b189409;
+    border-style: solid;
+    background-color: hsl(0, 76%, 5%);
+    background-image: url('/static/images/hillside.webp');
+    background-repeat: no-repeat ;
+    background-size: cover;
+    padding: 1rem;
+}
+
+section {
+    background-color: #54825d;
+    padding: 1rem;
+    border-radius: 5px;
+    box-shadow: 5px 5px 5px rgba(151, 5, 85, 0.1);
+}
+
+main {
+    background-image: url('/static/images/nature.jpg');
+    background-repeat: no-repeat ;
+    background-size: cover;
+    padding: 1rem;
+    max-width: 800px;
+    margin: 0 auto;
+}  
+form {
+    background-color: #77825e;
+    padding: 1rem;
+    border-radius: 5px;
+    box-shadow: 5px 5px 5px rgba(218, 29, 133, 0.1);
+} 
+
+form input, form textarea {
+    display: block;
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    width: 100%;
+    box-sizing: border-box;
+    border: 2px solid #d8ddd9;
+}
+form input {
+    border: 2px solid #5122c0;
+}
+form textarea {
+    border: 2px solid #5122c0;
+}
+section {
+    border-radius: 5px;
+    margin-bottom: 10px;
+    padding: 10px;
+    box-shadow: 5px 5px 5px rgba(151, 5, 85, 0.1);
+}
+form button {
+    font-size: 32px;
+    border-radius: 5px;
+    width: 100%;
+    background-color: #c4d8c2;
+    color: rgb(181, 19, 19);
+    border: 1px solid #000000;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+}
+form button:hover {
+    background-color: #df3918;
+    color: rgb(17, 199, 212);
+    border: 1px solid #cbeddf;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+}
+section #aboutme {
+    display: auto;
+    gap: 1rem;   
+    align-items: center;
+    border-radius: 0%;
+
+}
