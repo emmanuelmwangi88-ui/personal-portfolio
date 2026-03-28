@@ -1,11 +1,11 @@
 body {
-    background-image: url('/static/images/tsavo.png');
-    background-repeat: no-repeat ;
+    background-image: url('/static/images/portfolio.webp');
+    background-repeat: no-repeat;
     background-size: cover;
-    max-width: 100%;
-    font-family: Arial, sans-serif;
-    margin: 0px;
-    padding: 1rem;
+    margin-block: inherit;
+    text-align: start;
+    flex-grow: inherit;
+
 }
 header {
     background-color: #0e310b;
@@ -46,16 +46,8 @@ section {
     border-radius: 5px;
     box-shadow: 5px 5px 5px rgba(151, 5, 85, 0.1);
 }
-
-main {
-    background-image: url('/static/images/nature.jpg');
-    background-repeat: no-repeat ;
-    background-size: cover;
-    padding: 1rem;
-    max-width: 800px;
-    margin: 0 auto;
-}  
 form {
+    border-image-width: auto;
     background-color: #77825e;
     padding: 1rem;
     border-radius: 5px;
